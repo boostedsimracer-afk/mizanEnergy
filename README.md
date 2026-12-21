@@ -1,0 +1,69 @@
+# MizanEnergy
+
+**AI & Mathematical Optimization for Bahraini SME Utility Bills**  
+*AIDTC 2027 — Gulf University, Bahrain (Track: Design Optimization through Data-Driven Insights)*
+
+---
+
+## The Problem
+
+Effective **January 1, 2026** (Ministerial Decision No. 2 of 2025), non-domestic commercial businesses in Bahrain—cafés, clinics, barbershops, and retail shops—face a sharp **45% electricity tariff cliff**:
+
+- **Electricity Tier 1:** `0.022 BHD/kWh` (`22 fils/kWh`) for the first `5,000 kWh/month`
+- **Electricity Tier 2:** `0.032 BHD/kWh` (`32 fils/kWh`) for every kWh above `5,000 kWh/month`
+- **Water:** `0.775 BHD/m³` (`775 fils/m³`) flat
+- **Sewage (Non-Domestic):** `20%` fee on water charges
+- **Admin Fee:** `1.000 BHD/month` per active service account (VAT included)
+
+In Bahrain's extreme summer heat, air conditioning pushes SMEs past `5,000 kWh/month`, triggering Tier 2 charges. Existing utility apps only show past bills—they don't tell a business owner which energy upgrades to buy on a limited BHD budget.
+
+---
+
+## System Architecture
+
+MizanEnergy is **100% software-only** (no IoT/hardware dependencies, no LLM wrapper). It combines deterministic billing math, machine learning, and mixed-integer linear programming:
+
+| Module | Purpose | Status |
+| --- | --- | --- |
+| [`src/ewa_tariff.py`](src/ewa_tariff.py) | Deterministic 2026 EWA billing engine, tariff-cliff penalty tracking, and marginal savings | Complete |
+| `src/forecast.py` | `scikit-learn` cooling-load forecaster separating baseload from weather-driven summer AC load | Planned |
+| `src/optimizer.py` | `PuLP` MILP optimizer selecting the best upgrade bundle within a BHD budget and computing payback months | Planned |
+| Web Dashboard | Interactive "What-If" simulator for budgets, AC setpoints, monthly bill charts, and payback timelines | Planned |
+
+---
+
+## Project Structure
+
+```text
+mizanEnergy/
+├── data/
+│   ├── sme_profiles_mock.json   # 12-month mock SME profiles (cafe, clinic, barbershop)
+│   └── upgrades_mock.json       # Mock Bahraini energy upgrade catalog
+├── src/
+│   ├── __init__.py
+│   └── ewa_tariff.py            # 2026 EWA non-domestic billing engine
+├── tests/
+│   ├── __init__.py
+│   └── test_ewa_tariff.py       # Unit tests for billing math, cliff crossings, and validation
+├── GEMINI.md                    # Engineering rules & competition context
+├── requirements.txt
+└── README.md
+```
+
+---
+
+## Quickstart
+
+```bash
+pip install -r requirements.txt
+python -m pytest -v
+```
+
+---
+
+## Build Log & Milestones
+
+- **Dec 21, 2026 — Day 1:** Initialized project structure, implemented the deterministic 2026 EWA billing engine (`src/ewa_tariff.py`), defined contract-first JSON mock schemas (`data/`), and verified 11 `pytest` unit tests.
+- **Dec 24, 2026 (Target):** Swap in verified Bahraini BHD upgrade costs and SME profiles.
+- **Jan 10, 2027 (Deadline):** Submit AIDTC 2027 proposal (6-slide deck + abstract with proof-of-concept simulation charts).
+- **Feb 3, 2027 (Finals):** Live demo at Gulf University, Bahrain.
