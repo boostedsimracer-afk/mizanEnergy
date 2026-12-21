@@ -1,0 +1,41 @@
+[
+  {
+    "name": "Al-Muharraq Specialty Cafe",
+    "business_type": "cafe",
+    "budget_bhd": 650.000,
+    "monthly_kwh": [
+      3400, 3250, 3800, 4700, 5850, 7100,
+      8200, 8450, 7600, 6100, 4500, 3600
+    ],
+    "monthly_water_m3": [
+      68, 65, 72, 78, 86, 95,
+      104, 108, 98, 85, 74, 70
+    ]
+  },
+  {
+    "name": "Juffair Dental & Medical Clinic",
+    "business_type": "clinic",
+    "budget_bhd": 1100.000,
+    "monthly_kwh": [
+      4100, 3950, 4450, 5300, 6700, 7950,
+      9100, 9300, 8350, 6800, 4900, 4250
+    ],
+    "monthly_water_m3": [
+      52, 50, 54, 58, 64, 70,
+      76, 78, 72, 62, 55, 52
+    ]
+  },
+  {
+    "name": "Riffa Classic Barbershop",
+    "business_type": "barbershop",
+    "budget_bhd": 400.000,
+    "monthly_kwh": [
+      2600, 2500, 2950, 3750, 4950, 5900,
+      6750, 6900, 6150, 4850, 3400, 2750
+    ],
+    "monthly_water_m3": [
+      38, 36, 40, 44, 50, 56,
+      62, 64, 58, 48, 42, 39
+    ]
+  }
+]

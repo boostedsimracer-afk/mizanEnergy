@@ -1,0 +1,68 @@
+[
+  {
+    "id": "upg_inverter_ac",
+    "name": "Inverter Split AC Retrofit (2.5 Ton)",
+    "category": "cooling",
+    "cost_bhd": 420.000,
+    "cooling_reduction_pct": 0.28,
+    "baseload_reduction_pct": 0.0,
+    "monthly_kwh_offset": 0.0,
+    "lifespan_years": 10,
+    "notes": "Replaces legacy fixed-speed compressor AC with high-SEER tropicalized inverter unit."
+  },
+  {
+    "id": "upg_window_film",
+    "name": "Nano-Ceramic Window Heat-Rejection Film",
+    "category": "cooling",
+    "cost_bhd": 165.000,
+    "cooling_reduction_pct": 0.12,
+    "baseload_reduction_pct": 0.0,
+    "monthly_kwh_offset": 0.0,
+    "lifespan_years": 8,
+    "notes": "Blocks solar infrared heat gain on storefront glazing while preserving natural daylight."
+  },
+  {
+    "id": "upg_smart_thermostat",
+    "name": "Smart AC Scheduling & Setpoint Controller",
+    "category": "cooling",
+    "cost_bhd": 85.000,
+    "cooling_reduction_pct": 0.10,
+    "baseload_reduction_pct": 0.0,
+    "monthly_kwh_offset": 0.0,
+    "lifespan_years": 6,
+    "notes": "Automates overnight setback to 26C and prevents unscheduled cooling outside business hours."
+  },
+  {
+    "id": "upg_air_curtain",
+    "name": "Commercial Entrance Air Curtain",
+    "category": "cooling",
+    "cost_bhd": 140.000,
+    "cooling_reduction_pct": 0.09,
+    "baseload_reduction_pct": 0.0,
+    "monthly_kwh_offset": 0.0,
+    "lifespan_years": 8,
+    "notes": "Reduces hot humid air infiltration at high-traffic entrance doors."
+  },
+  {
+    "id": "upg_led_retrofit",
+    "name": "High-Efficiency LED Lighting Retrofit",
+    "category": "baseload",
+    "cost_bhd": 110.000,
+    "cooling_reduction_pct": 0.03,
+    "baseload_reduction_pct": 0.18,
+    "monthly_kwh_offset": 0.0,
+    "lifespan_years": 7,
+    "notes": "Replaces halogen/fluorescent fixtures with LED panels, lowering both lighting load and internal heat."
+  },
+  {
+    "id": "upg_rooftop_solar",
+    "name": "Compact 3 kWp Rooftop Solar PV Kit",
+    "category": "generation",
+    "cost_bhd": 950.000,
+    "cooling_reduction_pct": 0.0,
+    "baseload_reduction_pct": 0.0,
+    "monthly_kwh_offset": 420.0,
+    "lifespan_years": 20,
+    "notes": "Grid-tied rooftop solar array sized for small commercial roofs in Bahrain."
+  }
+]
